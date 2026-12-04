@@ -131,7 +131,7 @@ export default defineConfig(() => {
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
-        closeBundle(error?: Error): void {
+        closeBundle: (error?: Error) => {
           if (error) {
             return;
           }
