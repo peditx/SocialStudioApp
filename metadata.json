@@ -1,0 +1,6 @@
+{
+  "name": "Social Studio",
+  "description": "Mobile-first bilingual Persian & English video subtitle and watermark studio: extract audio, analyze speech, translate to Persian, resize video, add PNG watermarks and custom fonts, and export hardcoded MP4 or MKV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

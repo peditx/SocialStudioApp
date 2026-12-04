@@ -1,0 +1,70 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SocialStudio",
+  "version": "1.0.0",
+  "identifier": "com.peditx.socialstudio",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Social Studio",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 800,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; connect-src 'self' https: wss: http://localhost:1420; font-src 'self' data: https:;"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "android": {
+      "minSdkVersion": 24,
+      "versionCode": 1,
+      "debugApplicationIdSuffix": ".debug"
+    }
+  },
+  "plugins": {
+    "fs": {
+      "scope": {
+        "allowed": [
+          "$APPDATA/*",
+          "$DOWNLOAD/*",
+          "$DOCUMENT/*",
+          "$EXTERNAL/*",
+          "$CACHE/*"
+        ]
+      }
+    },
+    "http": {
+      "scope": {
+        "allowed": ["https://generativelanguage.googleapis.com/*", "https://api.openai.com/*", "https://api.anthropic.com/*"]
+      }
+    },
+    "notification": { "enabled": true },
+    "local-notification": { "enabled": true },
+    "biometric": { "enabled": true },
+    "geolocation": { "enabled": false },
+    "camera": { "enabled": true },
+    "clipboard": { "enabled": true },
+    "share": { "enabled": true },
+    "deep-link": { "enabled": true, "schemes": ["socialstudio"] }
+  }
+}

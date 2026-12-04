@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <style>
+    .bg { fill: #FFFFFF; }
+    .bg-stroke { stroke: #E4E4E7; }
+    .fg { fill: #09090B; }
+    .fg-stroke { stroke: #09090B; }
+    .muted { fill: #71717A; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #09090B; }
+      .bg-stroke { stroke: #27272A; }
+      .fg { fill: #FAFAFA; }
+      .fg-stroke { stroke: #FAFAFA; }
+      .muted { fill: #71717A; }
+    }
+  </style>
+  <rect class="bg bg-stroke" x="16" y="16" width="480" height="480" rx="112" stroke-width="6" />
+  <rect class="fg-stroke" x="108" y="104" width="296" height="196" rx="34" stroke-width="22" />
+  <rect class="muted" x="336" y="132" width="38" height="38" rx="9" />
+  <path class="fg" d="M222 154 L302 202 L222 250 Z" />
+  <rect class="fg" x="108" y="336" width="296" height="28" rx="14" />
+  <rect class="muted" x="156" y="384" width="200" height="24" rx="12" />
+</svg>
