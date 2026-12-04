@@ -22,16 +22,10 @@
     "http:allow-https",
     "notification:default",
     "notification:allow-send",
-    "local-notification:default",
-    "local-notification:allow-schedule",
     "biometric:default",
     "biometric:allow-authenticate",
     "clipboard:default",
     "clipboard:allow-read-text",
-    "clipboard:allow-write-text",
-    "share:default",
-    "share:allow-share",
-    "deep-link:default",
-    "deep-link:allow-open"
+    "clipboard:allow-write-text"
   ]
 }
