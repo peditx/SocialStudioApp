@@ -26,8 +26,6 @@
     "local-notification:allow-schedule",
     "biometric:default",
     "biometric:allow-authenticate",
-    "camera:default",
-    "camera:allow-capture",
     "clipboard:default",
     "clipboard:allow-read-text",
     "clipboard:allow-write-text",

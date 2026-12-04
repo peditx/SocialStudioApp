@@ -7,7 +7,6 @@ pub fn run() {
         .plugin(tauri_plugin_notification::init())
         .plugin(tauri_plugin_local_notification::init())
         .plugin(tauri_plugin_biometric::init())
-        .plugin(tauri_plugin_camera::init())
         .plugin(tauri_plugin_clipboard_manager::init())
         .plugin(tauri_plugin_share::init())
         .plugin(tauri_plugin_deep_link::init())
