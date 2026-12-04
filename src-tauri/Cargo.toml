@@ -25,16 +25,10 @@ tauri-plugin-log = "2"
 tauri-plugin-fs = "2"
 tauri-plugin-http = "2"
 tauri-plugin-notification = "2"
-tauri-plugin-local-notification = "2"
 tauri-plugin-biometric = "2"
 tauri-plugin-clipboard-manager = "2"
-tauri-plugin-share = "2"
-tauri-plugin-deep-link = "2"
 tauri-plugin-opener = "2"
 tauri-plugin-dialog = "2"
-tauri-plugin-process = "2"
-tauri-plugin-shell = "2"
-tauri-plugin-store = "2"
 
 # Async & HTTP
 tokio = { version = "1.42", features = ["full"] }
