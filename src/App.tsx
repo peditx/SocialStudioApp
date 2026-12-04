@@ -951,7 +951,7 @@ export default function App() {
         <div className="bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 text-xs font-medium px-4 py-2 text-center">
           {t.offlineBanner}
         </div>
-      ))
+      )}
 
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2 text-xs text-zinc-500 dark:text-zinc-400 min-w-0">
