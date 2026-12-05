@@ -37,8 +37,7 @@
     ],
     "android": {
       "minSdkVersion": 24,
-      "versionCode": 1,
-      "debugApplicationIdSuffix": ".debug"
+      "versionCode": 1
     }
   },
   "plugins": {
