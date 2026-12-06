@@ -39,7 +39,7 @@ futures-util = "0.3"
 rusqlite = { version = "0.32", features = ["bundled", "modern"] }
 
 # FFmpeg
-ffmpeg-next = "8.2"
+ffmpeg-next = "8.1"
 ffmpeg-sidecar = "0.4"
 
 # Image processing
