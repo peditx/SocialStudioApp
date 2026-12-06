@@ -63,8 +63,8 @@ percent-encoding = "2.3"
 url = "2.5"
 
 # Platform-specific
-#[cfg(all(not(target_os = "android"), not(target_os = "ios")))]
-tauri-plugin-android-keystore = "2"
+# tauri-plugin-android-keystore is desktop-only (not available for android/ios)
+tauri-plugin-android-keystore = { version = "2", optional = true }
 
 # #[cfg(target_os = "ios")]
 # tauri-plugin-ios-keychain = "2"
