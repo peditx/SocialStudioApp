@@ -63,7 +63,7 @@ percent-encoding = "2.3"
 url = "2.5"
 
 # Platform-specific
-#[cfg(target_os = "android")]
+#[cfg(all(not(target_os = "android"), not(target_os = "ios")))]
 tauri-plugin-android-keystore = "2"
 
 # #[cfg(target_os = "ios")]
